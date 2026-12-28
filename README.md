@@ -15,7 +15,9 @@ The approach decodes state, not content. The device never reads your thoughts. I
 
 What's in this repository
 File	Description
-index.html	The project website: the idea, the evidence, the staged research program and the story behind it
+index.html	The home page: the idea, the band, the 20 interviews and the story behind it
+band/	The product page for the band
+research/	The evidence, the staged research program and the paper
 Hearing-Silence-Adhikari-2026.pdf	The full research paper: Hearing Silence: Neural State Decoding and the Measurement of Metacognitive Awareness
 
 The research at a glance
